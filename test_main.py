@@ -19,7 +19,7 @@ def test_d10_measured_steps_all_present():
         "rolling boil", "a film coats the pan", "pulls clean from the sides",
         "cool 5 min to 60 C", "one at a time", "slow ribbon",
         "13 parchment squares (12 cm)", "10 cm ring", "12 mm star tip",
-        "1 litre neutral oil at 175 C", "lift the parchment out with tongs after 30 sec",
+        "2 litres neutral oil, 5 cm deep, at 175 C", "lift the parchment out with tongs after 30 sec",
         "2 min per side", "90 C inside", "no wet streak in a torn test ring",
         "return to 175 C between batches", "stand upright on a rack 3 min",
         "warm 80 g honey 1 min", "2 tbsp warm milk", "Dip warm tops 10 sec each, rest 2 min",
@@ -28,7 +28,7 @@ def test_d10_measured_steps_all_present():
 
 
 def test_extra_measured_steps_closed():
-    for cue in ["overlap the ends 1 cm", "fried first alone", "stand upright on a rack 3 min", "Dip warm tops 10 sec each"]:
+    for cue in ["overlap ends 1 cm", "fried first alone", "stand upright on a rack 3 min", "Dip warm tops 10 sec each", "8 g lemon zest"]:
         assert cue in TEXT, cue
     assert TEXT.index("fried first alone") < TEXT.index("Dip warm tops 10 sec each")
 
